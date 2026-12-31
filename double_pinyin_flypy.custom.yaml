@@ -2,3 +2,5 @@
 patch:
   # （按需选择）清空 preedit_format 中的内容，输入时显示双拼编码
   translator/preedit_format: []
+  # 自定义短语支持前缀补全（输入拉丁名前几个字母即可看到候选）
+  custom_phrase/enable_completion: true
