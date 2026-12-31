@@ -2,5 +2,12 @@
 patch:
   # （按需选择）清空 preedit_format 中的内容，输入时显示双拼编码
   translator/preedit_format: []
-  # 自定义短语支持前缀补全（输入拉丁名前几个字母即可看到候选）
-  custom_phrase/enable_completion: true
+  # 要素拉丁名：独立词库 + 低权重，候选排在候选框尾部（保留前缀补全）
+  engine/translators/@next: table_translator@aspect_latin
+  aspect_latin:
+    dictionary: ""
+    user_dict: aspect_latin
+    db_class: stabledb
+    enable_completion: true
+    enable_sentence: false
+    initial_quality: -99
